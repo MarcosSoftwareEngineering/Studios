@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br"> <!-- Defines the document type and sets the language to Brazilian Portuguese -->
+<head>
+    <meta charset="UTF-8"> <!-- Ensures proper character encoding (supports accents and special characters) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on mobile devices -->
+    <title>Studios Delivery Checklist - Feb 12, 2026</title> <!-- Title shown in the browser tab -->
+    <link rel="stylesheet" href="style.css"> <!-- Links external CSS file for styling -->
+</head>
+<body>
+    <div class="container"> <!-- Main container for page content -->
+        <header>
+            <h1>🚧 Studios Delivery Checklist</h1> <!-- Main heading with an emoji -->
+            <p>Last Update: 12/02/2026</p> <!-- Displays the last update date -->
+        </header>
+
+        <div class="search-box"> <!-- Search input section -->
+            <input type="text" id="searchInput" 
+                   placeholder="🔍 Search for item (e.g., 'Pintura', 'Torneira')..." 
+                   onkeyup="filterTable()"> <!-- Input field with placeholder text and event to filter table -->
+        </div>
+
+        <div class="table-wrapper"> <!-- Wrapper for the table to allow styling and scrolling -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item de Verificação</th> <!-- Column for checklist items -->
+                        <th>Estúdio 06</th> <!-- Column for Studio 06 -->
+                        <th>Estúdio 07</th> <!-- Column for Studio 07 -->
+                        <th>Estúdio 08</th> <!-- Column for Studio 08 -->
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Table body will be dynamically filled with data using JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="./index.js"></script> <!-- Links external JavaScript file for functionality -->
+</body>
+</html>
